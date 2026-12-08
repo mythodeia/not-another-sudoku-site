@@ -1,4 +1,16 @@
-:root { color-scheme: light dark; --bg:#f4f6fb; --surface:#fff; --text:#20283d; --muted:#59657c; --line:#dde3ee; --accent:#384cbd; --soft:#edf0ff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height:1.75; }
+:root {
+  color-scheme: dark;
+  --bg: #14121c;
+  --surface: #1e1a29;
+  --text: #f7f4ff;
+  --muted: #bbb6ca;
+  --line: #383341;
+  --accent: #c4a8ff;
+  --accent-ink: #211533;
+  --soft: #2b2339;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.75;
+}
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--text); }
 a { color:var(--accent); text-underline-offset:4px; overflow-wrap:anywhere; }
@@ -6,8 +18,9 @@ a:hover { text-decoration-thickness:2px; }
 a:focus-visible { outline:3px solid var(--accent); outline-offset:5px; border-radius:4px; }
 .site-header, main, .site-footer { width:min(100% - 40px, 840px); margin-inline:auto; }
 .site-header { display:flex; align-items:center; justify-content:space-between; gap:24px; padding-block:30px; }
-.brand { display:flex; align-items:center; gap:13px; }
-.brand img { width:56px; height:56px; border-radius:13px; box-shadow:0 4px 14px #16204418; }
+.brand { display:flex; align-items:center; gap:13px; color:var(--text); text-decoration:none; }
+.brand:hover .brand-name { text-decoration:underline; }
+.brand img { width:56px; height:56px; border-radius:13px; box-shadow:0 4px 14px #0e0b1766; }
 .brand-name { font-weight:750; font-size:1.05rem; letter-spacing:-.025em; }
 .brand-caption { display:block; color:var(--muted); font-size:.82rem; }
 nav { display:flex; gap:6px; }
@@ -25,12 +38,14 @@ ul { padding-left:22px; }
 .date { display:inline-block; color:var(--muted); background:var(--bg); border-radius:8px; padding:5px 10px; font-size:.85rem; margin:0 0 18px; }
 .contact-card { background:var(--soft); border-radius:16px; padding:24px; margin-block:28px; }
 .contact-card h2 { border:0; padding:0; margin:0 0 10px; }
-.email-button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:10px 22px; background:var(--accent); color:#fff; border-radius:10px; font-weight:650; text-decoration:none; margin:8px 0; }
+.email-button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:10px 22px; background:var(--accent); color:var(--accent-ink); border-radius:999px; font-weight:650; text-decoration:none; margin:8px 0; }
+.email-button:hover { background:#d7c3ff; }
 .contact-card .email-address { display:block; font-size:.9rem; }
 .site-footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px 24px; padding:26px 4px 40px; color:var(--muted); font-size:.8rem; }
 .site-footer p { margin:0; }
 .skip-link { position:absolute; left:20px; top:-100px; padding:10px; background:var(--surface); z-index:1; }
 .skip-link:focus { top:10px; }
-@media (prefers-color-scheme:dark) { :root { --bg:#111521; --surface:#1a2030; --text:#edf0f8; --muted:#b1bbce; --line:#30394d; --accent:#b5c1ff; --soft:#262f49; } .email-button { background:#b5c1ff; color:#182044; } }
 @media (max-width:540px) { .site-header { flex-direction:column; align-items:flex-start; gap:18px; padding-block:24px; } nav { width:100%; } nav a { flex:1; text-align:center; } main { border-radius:18px; } .contact-card { padding:20px; } .email-button { width:100%; } .site-footer { flex-direction:column; } }
-@media print { body { background:white; color:black; } .site-header,nav,.skip-link { display:none; } main { border:0; box-shadow:none; width:100%; padding:0; } }
+@media print {
+  :root { color-scheme:light; --bg:#fff; --surface:#fff; --text:#000; --muted:#333; --line:#bbb; --accent:#000; --accent-ink:#fff; --soft:#fff; } .site-header,nav,.skip-link { display:none; } main { border:0; box-shadow:none; width:100%; padding:0; }
+}
