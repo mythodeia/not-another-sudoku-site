@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14121e">
+  <meta name="description" content="Explore Not Another Sudoku for iPhone and iPad. Discover Fog mode, race a friend, solve together, or try a playable mini Sudoku.">
+  <meta property="og:title" content="Not Another Sudoku — Sudoku with a twist">
+  <meta property="og:description" content="Take a quiet solo break, race a friend, or share a grid in co-op. Try a mini puzzle right here.">
+  <meta property="og:image" content="https://mythodeia.github.io/not-another-sudoku-privacy/marketing/assets/social.jpg">
+  <meta property="og:image:alt" content="Not Another Sudoku showing the home menu and co-op game on two iPhones">
+  <title>Not Another Sudoku — Sudoku with a twist</title>
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="wrap masthead">
+  <a class="brand" href="#content"><img src="assets/app-icon.png" width="38" height="38" alt="">Not Another Sudoku</a>
+  <nav aria-label="Main"><a href="#features">Explore the app</a><a href="#mini">Mini puzzle</a><a class="support" href="../support.html">Support</a></nav>
+</header>
+<main id="content">
+  <section class="wrap hero" aria-labelledby="headline">
+    <div class="intro">
+      <p class="kicker"><span class="mini-grid" aria-hidden="true"></span> For iPhone &amp; iPad</p>
+      <h1 id="headline">Sudoku with<br><em>a twist.</em></h1>
+      <p class="lead">Settle into a solo puzzle, uncover a board hiding in the fog, or team up with a friend to fill the final square.</p>
+      <div class="actions"><a class="primary" href="#mini"><span class="play" aria-hidden="true"></span>Play a mini puzzle</a><a class="secondary" href="#features">Explore the app</a></div>
+      <div class="store-callout">
+        <a href="https://apps.apple.com/us/app/not-another-sudoku/id6808982854" class="store-qr" aria-label="Open Not Another Sudoku on the App Store when it launches">
+          <img src="assets/app-store-qr.png" width="148" height="148" alt="">
+        </a>
+        <div><h2>Coming soon to the App Store</h2>
+          <p>Scan to download on iPhone or iPad at launch.</p>
+          <a class="store-link" href="https://apps.apple.com/us/app/not-another-sudoku/id6808982854">Open App Store link</a>
+        </div>
+      </div>
+    </div>
+    <div class="showcase">
+      <div class="stage">
+        <span class="tile tile-six" aria-hidden="true">6</span><span class="tile tile-two" aria-hidden="true">2</span>
+        <div class="device"><img id="preview" src="assets/classic.webp" alt="Classic Sudoku with a dark 9 by 9 grid and purple number keys" fetchpriority="high"></div>
+        <span class="tile tile-nine" aria-hidden="true">9</span>
+      </div>
+      <div class="switcher" role="group" aria-label="Choose an app screenshot" hidden>
+        <button type="button" aria-pressed="true" data-mode="classic">Classic</button>
+        <button type="button" aria-pressed="false" data-mode="fog">Fog</button>
+        <button type="button" aria-pressed="false" data-mode="coop">Co-op</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features wrap" aria-labelledby="features-title">
+    <div class="section-head"><div><p class="kicker">Inside the app</p><h2 id="features-title">More ways to play.</h2></div>
+    <p>Go small with a 4×4, stretch out on a 6×6, or take on a classic 9×9.</p></div>
+    <div class="cards">
+      <article class="card daily"><div class="card-art"><img src="assets/daily.webp" loading="lazy" alt="Daily challenge calendar with a Copper Knot monthly trophy"></div><div class="card-copy"><p class="kicker">Daily challenge</p><h3>A date with Sudoku.</h3><p>Everyone gets the same puzzle each day. Fill a month on the calendar to earn its trophy.</p></div></article>
+      <article class="card friends"><div class="card-art"><img src="assets/race.webp" loading="lazy" alt="A head-to-head Sudoku race"><img src="assets/coop.webp" loading="lazy" alt="Two players solving a shared co-op board"></div><div class="card-copy"><p class="kicker">Multiplayer</p><h3>Room for two.</h3><p>Race a friend on matching boards or fill one grid together in co-op. Play online through Game Center.</p></div></article>
+      <article class="card awards"><div class="card-art" aria-hidden="true"><img src="assets/first_puzzle.webp" loading="lazy" alt=""><img src="assets/extreme_solver.webp" loading="lazy" alt=""><img src="assets/streak_7.webp" loading="lazy" alt=""></div><div class="card-copy"><p class="kicker">Achievements</p><h3>Every solve adds up.</h3><p>Earn your first-win badge, build a streak, and work your way up to an Extreme solve.</p></div></article>
+      <article class="card mode-card fog">
+        <div class="card-art"><img src="assets/fog.webp" loading="lazy" alt="A Fog puzzle with just a few squares visible around each clue"></div>
+        <div class="card-copy"><p class="kicker">Fog mode</p><h3>Lift the fog.</h3><p>Start with part of the grid hidden. Each correct entry reveals nearby squares and gives you new clues to work with.</p></div>
+      </article>
+      <article class="card mode-card timed">
+        <div class="card-art"><img src="assets/timed.webp" loading="lazy" alt="A Timed Sudoku puzzle with a countdown above the grid"></div>
+        <div class="card-copy"><p class="kicker">Timed mode</p><h3>Beat the clock.</h3><p>Set a countdown from 30 seconds to 30 minutes. Can you place the last digit before time runs out?</p></div>
+      </article>
+    </div>
+    <div class="solo"><h3>Five ways to play solo</h3><p>Keep it Classic, beat the clock in Timed, or raise the stakes in Hardcore. Slow down in Zen, or reveal the board one correct move at a time in Fog.</p></div>
+  </section>
+
+  <section class="wrap sample" id="mini" aria-labelledby="mini-title">
+    <div><p class="kicker"><span class="mini-grid" aria-hidden="true"></span>Play a 4×4 mini</p>
+    <h2 id="mini-title">Your move.</h2><p>Fill each row, column, and 2×2 box with the numbers 1 to 4. Each number appears once in each.</p>
+    <p class="instruction" id="instructions">Choose an empty square and enter a number.</p></div>
+    <div id="game" hidden>
+      <div id="board" role="group" aria-label="Mini Sudoku board" aria-describedby="instructions"></div>
+      <div class="board-foot"><span id="feedback" role="status">Ready to play</span><button type="button" id="reset">Start over</button></div>
+    </div>
+    <noscript><p>Enable JavaScript to play the mini puzzle.</p></noscript>
+  </section>
+</main>
+<footer class="wrap"><div class="brand"><img src="assets/app-icon.png" width="32" height="32" alt="">Not Another Sudoku</div><small>© 2026 Konstantinos Koronellos</small><nav aria-label="Footer"><a href="../support.html">Support</a><a href="../">Privacy</a></nav></footer>
+</body>
+</html>
