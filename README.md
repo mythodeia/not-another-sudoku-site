@@ -9,9 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://mythodeia.github.io/not-another-sudoku-privacy/support.html">Support</a>
+  <a href="https://mythodeia.github.io/not-another-sudoku-site/marketing/">Website</a>
   ·
-  <a href="https://mythodeia.github.io/not-another-sudoku-privacy/">Privacy Policy</a>
+  <a href="https://mythodeia.github.io/not-another-sudoku-site/support.html">Support</a>
+  ·
+  <a href="https://mythodeia.github.io/not-another-sudoku-site/">Privacy Policy</a>
 </p>
 
 ## Find your way to play
@@ -41,14 +43,14 @@ Solo puzzles can be played offline. Progress is stored locally, with optional pr
 
 ## Get help
 
-Visit the [Support page](https://mythodeia.github.io/not-another-sudoku-privacy/support.html) for troubleshooting guidance and frequently asked questions, or email [notanothersudoku@gmail.com](mailto:notanothersudoku@gmail.com).
+Visit the [Support page](https://mythodeia.github.io/not-another-sudoku-site/support.html) for troubleshooting guidance and frequently asked questions, or email [notanothersudoku@gmail.com](mailto:notanothersudoku@gmail.com).
 
 Inside the app, open **Settings → Support & Diagnostics → Email Support** to prepare a support email with diagnostic logs attached.
 
-Read the [Privacy Policy](https://mythodeia.github.io/not-another-sudoku-privacy/) for details about local storage, optional iCloud sync, Game Center, and support correspondence.
+Read the [Privacy Policy](https://mythodeia.github.io/not-another-sudoku-site/) for details about local storage, optional iCloud sync, Game Center, and support correspondence.
 
 ## About this repository
 
-This repository hosts the app's public support and privacy pages on GitHub Pages. The app's source code is maintained separately.
+This repository hosts the app's official website, support page, and privacy policy on GitHub Pages. The app's source code is maintained separately.
 
 © 2026 Konstantinos Koronellos. All rights reserved.
