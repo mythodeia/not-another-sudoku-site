@@ -2,64 +2,347 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Get support for Not Another Sudoku for iPhone and iPad.">
-  <title>Support — Not Another Sudoku</title>
-  <link rel="icon" type="image/png" href="app-icon.png">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Support · Not Another Sudoku</title>
+  <meta name="description" content="Get help with Not Another Sudoku: contact support, report a problem, and find answers about iCloud sync, backups, Daily Challenges, Race a Friend, co-op and more.">
+  <meta property="og:title" content="Not Another Sudoku Support">
+  <meta property="og:description" content="Help, answers and a direct line to the developer.">
+  <meta property="og:image" content="https://mythodeia.github.io/not-another-sudoku-site/assets/img/og-image.jpg">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>
+    (function () {
+      var system = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      try { document.documentElement.dataset.theme = localStorage.getItem("nas-theme") || system; }
+      catch (e) { document.documentElement.dataset.theme = system; }
+    })();
+  </script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/footer.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/support.js" defer></script>
 </head>
 <body>
-<a class="skip-link" href="#content">Skip to content</a>
-<header class="site-header">
-  <a class="brand" href="./marketing/" aria-label="Not Another Sudoku website"><img src="app-icon.png" alt="" width="56" height="56"><div><span class="brand-name">Not Another Sudoku</span><span class="brand-caption">for iPhone, iPad &amp; iPhone Duo</span></div></a>
-  <nav aria-label="Main navigation"><a href="./support.html" aria-current="page">Support</a><a href="./">Privacy</a></nav>
-</header>
-<main id="content">
-  <p class="eyebrow">Here to help</p>
-  <h1>A little help, whenever<br>you need it.</h1>
-  <p>Need help with Not Another Sudoku? Contact the developer for help, bug reports, feedback, or feature requests.</p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-apple" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17"/></symbol>
+      <symbol id="i-timer" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.6 1.6M9.5 2.8h5M18.6 6.4l1.4-1.4"/></symbol>
+      <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21c-3.9 0-6.5-2.6-6.5-6.2 0-3.8 3.2-5.9 3.9-9.8 2.3 1.4 3.6 3.7 3.7 5.9 1-.6 1.7-1.6 1.9-2.9 2.2 1.7 3.5 4.2 3.5 6.8 0 3.6-2.6 6.2-6.5 6.2z"/><path d="M12 21c-1.6 0-2.7-1.1-2.7-2.6 0-1.7 1.6-2.6 2.3-4.3 1.6 1 3.1 2.4 3.1 4.3 0 1.5-1.1 2.6-2.7 2.6z"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13.5 15-14-.2 9.6-5.6 15-14 15"/><path d="M5 19c3-4 6-6.5 10-8.5"/></symbol>
+      <symbol id="i-fog" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6.5 13.5a4.5 4.5 0 0 1 .4-9 5.5 5.5 0 0 1 10.3 1.8 3.6 3.6 0 0 1 .3 7.2"/><path d="M4 16.5h12M8 19.5h12"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M13.5 2.5 5 13.5h6l-1 8 8.5-11h-6z"/></symbol>
+      <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19.5a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2a4.8 4.8 0 0 1 5 5.3"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.4" fill="currentColor"/></symbol>
+      <symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v1.5A3.5 3.5 0 0 0 7.5 11M17 6h3v1.5a3.5 3.5 0 0 1-3.5 3.5M12 14v3.5M8 20.5h8l-1-3H9z"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3.5 20.5h17M6.5 17v-5M11 17V6.5M15.5 17v-8M20 17v-3"/></symbol>
+      <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.3 0 1.8-.9 1.4-2-.5-1.3.4-2.5 1.8-2.5h1.6a3.7 3.7 0 0 0 3.7-3.7C20.5 7.6 16.7 3.5 12 3.5z"/><circle cx="7.8" cy="11" r="1.1" fill="currentColor"/><circle cx="10.5" cy="7.4" r="1.1" fill="currentColor"/><circle cx="15" cy="7.8" r="1.1" fill="currentColor"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="10.5" width="14" height="10" rx="2.4"/><path d="M8.2 10.5V8a3.8 3.8 0 0 1 7.6 0v2.5"/></symbol>
+      <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7.2 18.5h10.3a4.2 4.2 0 0 0 .4-8.4 6 6 0 0 0-11.6 1.2 3.6 3.6 0 0 0 .9 7.2z"/></symbol>
+      <symbol id="i-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5l17 17M10.4 6.2A9 9 0 0 1 12 6c5.2 0 8.8 6 8.8 6a15.6 15.6 0 0 1-2.7 3.3M6.6 7.7C4.5 9.2 3.2 12 3.2 12s3.6 6 8.8 6a8.7 8.7 0 0 0 4.2-1.1"/><path d="M10 10.1a2.7 2.7 0 0 0 3.8 3.8"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6.5" y="2.5" width="11" height="19" rx="2.8"/><path d="M10.5 5h3" stroke-linecap="round"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.8h-15z"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></symbol>
+      <symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17.5h6M10 20.5h4M8.5 14.5a6 6 0 1 1 7 0c-.8.6-1.2 1.5-1.2 2.5V17.5H9.7V17c0-1-.4-1.9-1.2-2.5z"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11a1 1 0 0 1 1 1v15a2 2 0 0 0-2-2H4z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13a1 1 0 0 0-1 1v15a2 2 0 0 1 2-2h6z"/></symbol>
+      <symbol id="i-access" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="7.6" r="1.3" fill="currentColor"/><path d="M7.5 10.2 12 11l4.5-.8M12 11v3.2l-2.2 4M12 14.2l2.2 4"/></symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 7v10M21 12h0"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3.5 7.5 12 3.2l8.5 4.3v9L12 20.8l-8.5-4.3z"/><path d="M3.5 7.5 12 11.8l8.5-4.3M12 11.8v9"/></symbol>
+      <symbol id="i-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.4"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.4"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.4"/><path d="M14 14h2.5v2.5H14zM18 18h2.5v2.5H18zM14 19.5h1.5M19.5 14v1.5" stroke-linecap="round"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m3.8 7 8.2 6 8.2-6"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="8.5" y="8.5" width="12" height="12" rx="2.5"/><path d="M15.5 8.5V6A2.5 2.5 0 0 0 13 3.5H6A2.5 2.5 0 0 0 3.5 6v7A2.5 2.5 0 0 0 6 15.5h2.5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M10 3.5 11.8 8.2 16.5 10l-4.7 1.8L10 16.5l-1.8-4.7L3.5 10l4.7-1.8zM18 14l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9z"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4v4.5H15"/></symbol>
+      <symbol id="i-erase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M9 19.5h11M4.6 13.9l8.5-8.5a2 2 0 0 1 2.8 0l3.2 3.2a2 2 0 0 1 0 2.8L12 18.5H8.9l-4.3-4.3a.4.4 0 0 1 0-.3z"/><path d="m8.5 10 6 6"/></symbol>
+      <symbol id="i-bug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="7" y="7.5" width="10" height="13" rx="5"/><path d="M9 7.5a3 3 0 0 1 6 0M12 11v9.5M3.5 13H7M17 13h3.5M4.5 8.5 7.3 10M19.5 8.5 16.7 10M4.5 18.5l2.8-1.5M19.5 18.5l-2.8-1.5"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2.8v2.4M12 18.8v2.4M21.2 12h-2.4M5.2 12H2.8M18.5 5.5l-1.7 1.7M7.2 16.8l-1.7 1.7M18.5 18.5l-1.7-1.7M7.2 7.2 5.5 5.5" stroke-linecap="round"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.6 3.6 5.4 3.6 8.5s-1 5.9-3.6 8.5c-2.6-2.6-3.6-5.4-3.6-8.5s1-5.9 3.6-8.5z"/></symbol>
+      <symbol id="i-pencil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4.5 19.5 5.3 15.6 15.8 5.1a2 2 0 0 1 2.8 0l.3.3a2 2 0 0 1 0 2.8L8.4 18.7z"/><path d="m14 7 3 3"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <section class="contact-card" aria-labelledby="contact-title">
-    <h2 id="contact-title">Contact support</h2>
-    <p>Questions, feedback, or something not working as expected?</p>
-    <a class="email-button" href="mailto:notanothersudoku@gmail.com?subject=Not%20Another%20Sudoku%20Support">Email Support</a>
-    <a class="email-address" href="mailto:notanothersudoku@gmail.com">notanothersudoku@gmail.com</a>
-    <p>You can also open <strong>Settings → Support &amp; Diagnostics → Email Support</strong> in the app to prepare an email with diagnostic logs attached. Review the message and attachment before sending.</p>
-  </section>
+  <!-- The header lives in assets/js/header.js. The plain version inside the tag is only shown if JavaScript is off. -->
+  <nas-header page="support"><header class="site-header"><div class="header-pill"><a class="brand" href="index.html"><img src="assets/img/app-icon-256.png" alt="" width="32" height="32"><span class="brand-name">Not Another <b>Sudoku</b></span></a><nav class="site-nav" aria-label="Main"><a href="index.html#boards">Features</a> <a href="support.html">Support</a> <a href="privacy.html">Privacy</a></nav></div></header></nas-header>
+  <script src="assets/js/header.js"></script>
 
-  <h2>Report a problem</h2>
-  <p>To help investigate your report, please include:</p>
-  <ul>
-    <li>The app version and build number, shown in the app's Settings.</li>
-    <li>Your iPhone (Duo) or iPad model and iOS or iPadOS version.</li>
-    <li>What you were doing, what you expected, and what happened instead.</li>
-    <li>The steps to reproduce the issue, if you know them.</li>
-    <li>A screenshot or screen recording, if helpful, with personal information removed.</li>
-  </ul>
-  <p>Never send passwords, verification codes, or Apple Account credentials. A full game backup is not needed for an initial support request.</p>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot" aria-hidden="true"></span>Support</div>
+          <h1>Stuck on<br><span class="ink-gradient">a square?</span></h1>
+          <p>Questions, bugs, feedback or a feature you’d love to see. Every message is read by the developer.</p>
+        </div>
+        <div class="pencil-cell" aria-hidden="true">
+          <b>1</b><b></b><b></b>
+          <b></b><b>5</b><b></b>
+          <b>7</b><b></b><b>9</b>
+          <span class="q">?</span>
+        </div>
+      </div>
+    </section>
 
-  <h2>Common questions</h2>
-  <h3>Where can I find the game instructions?</h3>
-  <p>Open <strong>Settings → How to Play</strong> in the app for the Sudoku rules and solving guidance.</p>
+    <div class="container">
+      <div class="contact-card card" data-reveal>
+        <div class="tile-icon"><svg aria-hidden="true"><use href="#i-mail"/></svg></div>
+        <div>
+          <h2>Email support</h2>
+          <a class="email" data-email data-email-subject="Not Another Sudoku Support" href="mailto:notanothersudoku@gmail.com">notanothersudoku@gmail.com</a>
+          <p>Questions, bug reports, feedback and feature requests are all welcome. Please don’t include passwords or verification codes.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" data-email data-email-keep-label data-email-subject="Not Another Sudoku Support" href="mailto:notanothersudoku@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email us</a>
+          <button class="button button-secondary" type="button" data-copy-email><svg aria-hidden="true"><use href="#i-copy"/></svg>Copy</button>
+        </div>
+      </div>
 
-  <h3>How does iCloud sync work?</h3>
-  <p>iCloud sync is optional and uses your private iCloud storage. To sync between devices, use the same Apple Account and enable iCloud sync in the app on each device. The app's Settings includes iCloud sync status and diagnostics. Turning sync off keeps local data and stops synchronization on that device; it does not delete existing iCloud records.</p>
+      <div class="doc-layout">
+        <nav class="doc-toc" aria-label="On this page">
+          <strong>On this page</strong>
+          <a href="#in-app" data-n="1">From the app</a>
+          <a href="#report" data-n="2">Report a problem</a>
+          <a href="#faq" data-n="3">FAQ</a>
+          <a href="#requirements" data-n="4">Requirements</a>
+          <a href="#privacy" data-n="5">Privacy</a>
+        </nav>
 
-  <h3>How can I keep a backup of my progress?</h3>
-  <p>Use the backup export and import options in the app's Settings. Keep exported backup files somewhere private: they can contain progress, settings, history, and custom background images. Before troubleshooting a progress issue, export a backup if possible.</p>
+        <div class="doc">
+          <section id="in-app">
+            <h2><span class="n">1</span>The fastest way: from the app</h2>
+            <p>The app can prepare an email for you with its diagnostic logs already attached, which helps track down problems much faster.</p>
+            <div class="path" aria-label="Settings, then Support and Diagnostics, then Email Support">
+              <span><svg aria-hidden="true"><use href="#i-gear"/></svg>Settings</span>
+              <i><svg aria-hidden="true"><use href="#i-chevron"/></svg></i>
+              <span>Support &amp; Diagnostics</span>
+              <i><svg aria-hidden="true"><use href="#i-chevron"/></svg></i>
+              <span><svg aria-hidden="true"><use href="#i-mail"/></svg>Email Support</span>
+            </div>
+            <div class="callout">
+              <svg aria-hidden="true"><use href="#i-eye-off"/></svg>
+              <p>Diagnostic logs stay on your device until you choose to send them. Review the message and attachment before you tap Send.</p>
+            </div>
+          </section>
 
-  <h3>What do Race a Friend and co-op require?</h3>
-  <p>Multiplayer uses Apple's Game Center and requires an internet connection. Check that both players are signed in to Game Center and are using the latest available version of the app. If a connection fails, include any displayed message in your support request.</p>
+          <section id="report">
+            <h2><span class="n">2</span>Report a problem</h2>
+            <p>Not near your device, or prefer to write from here? Fill in what you know and we’ll open your mail app with everything laid out. Nothing is sent until you press Send there.</p>
 
-  <h3>Can I suggest a feature?</h3>
-  <p>Yes. Send your idea to the support email above and explain how it would improve your experience.</p>
+            <form class="report card" data-report novalidate>
+              <div class="field wide">
+                <span class="label" id="topic-label">What’s it about?</span>
+                <div class="topics" role="radiogroup" aria-labelledby="topic-label">
+                  <input type="radio" name="topic" id="t-bug" value="Bug report" checked><label for="t-bug"><svg aria-hidden="true"><use href="#i-bug"/></svg>Something’s not working</label>
+                  <input type="radio" name="topic" id="t-sync" value="iCloud sync or backup"><label for="t-sync"><svg aria-hidden="true"><use href="#i-cloud"/></svg>Sync or backup</label>
+                  <input type="radio" name="topic" id="t-multi" value="Race a Friend or co-op"><label for="t-multi"><svg aria-hidden="true"><use href="#i-people"/></svg>Race or co-op</label>
+                  <input type="radio" name="topic" id="t-idea" value="Feature idea"><label for="t-idea"><svg aria-hidden="true"><use href="#i-bulb"/></svg>Feature idea</label>
+                  <input type="radio" name="topic" id="t-other" value="Question"><label for="t-other"><svg aria-hidden="true"><use href="#i-sparkles"/></svg>Something else</label>
+                </div>
+              </div>
+              <div class="report-grid" style="margin-top:18px">
+                <div class="field">
+                  <label for="r-device">Device <small>e.g. iPhone 17, iPad Air</small></label>
+                  <input id="r-device" name="device" autocomplete="off">
+                </div>
+                <div class="field">
+                  <label for="r-os">iOS or iPadOS version <small>Settings › General › About</small></label>
+                  <input id="r-os" name="os" autocomplete="off" placeholder="e.g. 26.2">
+                </div>
+                <div class="field">
+                  <label for="r-version">App version and build <small>shown in the app’s Settings</small></label>
+                  <input id="r-version" name="version" autocomplete="off">
+                </div>
+                <div class="field">
+                  <label for="r-where">Where in the app? <small>optional</small></label>
+                  <select id="r-where" name="where">
+                    <option value="">Choose…</option>
+                    <option>Solo game (Classic, Timed, Hardcore, Zen)</option>
+                    <option>Fog</option>
+                    <option>Daily Challenge or calendar</option>
+                    <option>Race a Friend</option>
+                    <option>Co-op</option>
+                    <option>Progress, history or achievements</option>
+                    <option>Settings, themes or shop</option>
+                    <option>iCloud sync or backups</option>
+                    <option>Somewhere else</option>
+                  </select>
+                </div>
+                <div class="field wide">
+                  <label for="r-what">What happened? <small>what you were doing, what you expected, and what happened instead</small></label>
+                  <textarea id="r-what" name="what"></textarea>
+                </div>
+                <div class="field wide">
+                  <label for="r-steps">Steps to make it happen again <small>optional, but very helpful</small></label>
+                  <textarea id="r-steps" name="steps" placeholder="1. &#10;2. &#10;3. "></textarea>
+                </div>
+              </div>
+              <div class="report-foot">
+                <p>A screenshot or screen recording helps a lot. Attach it in your mail app after it opens, with any personal details removed.</p>
+                <button class="button button-primary" type="submit"><svg aria-hidden="true"><use href="#i-mail"/></svg>Open in Mail</button>
+              </div>
+            </form>
+            <div class="callout warn">
+              <svg aria-hidden="true"><use href="#i-lock"/></svg>
+              <p><strong>Never send</strong> passwords, verification codes or Apple Account details. You also don’t need to send a full game backup with your first message; we’ll ask if one would help.</p>
+            </div>
+          </section>
 
-  <h2>Privacy</h2>
-  <p>See the <a href="./">Privacy Policy</a> for information about local storage, iCloud, Game Center, and support correspondence.</p>
-</main>
-<footer class="site-footer">
-  <p>© 2026 Konstantinos Koronellos. All rights reserved.</p>
-  <a href="mailto:notanothersudoku@gmail.com">notanothersudoku@gmail.com</a>
-</footer>
+          <section id="faq">
+            <h2><span class="n">3</span>Frequently asked questions</h2>
+            <div class="faq-tools">
+              <label class="search">
+                <svg aria-hidden="true"><use href="#i-search"/></svg>
+                <span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search questions</span>
+                <input type="search" placeholder="Search questions…" data-faq-search>
+              </label>
+              <div class="chips" data-faq-chips>
+                <button type="button" aria-pressed="true" data-cat="all">All</button>
+                <button type="button" aria-pressed="false" data-cat="play">Playing</button>
+                <button type="button" aria-pressed="false" data-cat="progress">Progress</button>
+                <button type="button" aria-pressed="false" data-cat="data">Sync &amp; data</button>
+                <button type="button" aria-pressed="false" data-cat="multi">Multiplayer</button>
+              </div>
+            </div>
+
+            <div class="faq" data-faq>
+              <details data-cat="play">
+                <summary>Where can I learn the rules and solving techniques?</summary>
+                <div class="answer"><p>Open <strong>Settings › How to Play</strong>. The guide covers Sudoku fundamentals and walks through real solving techniques. In a game, hints are technique-aware too, so they explain why a number fits.</p></div>
+              </details>
+              <details data-cat="play">
+                <summary>What’s the difference between the game modes?</summary>
+                <div class="answer">
+                  <p>Each mode has its own rules for the timer, hints and undo:</p>
+                  <ul>
+                    <li><strong>Classic</strong> is the standard game, with notes, hints, undo and redo.</li>
+                    <li><strong>Timed</strong> gives you a countdown you choose, from 30 seconds to 30 minutes.</li>
+                    <li><strong>Hardcore</strong> has stricter rules, and its wins score higher.</li>
+                    <li><strong>Zen</strong> has no pressure at all. Zen wins don’t count toward Puzzles Solved.</li>
+                    <li><strong>Fog</strong> hides part of the board; correct entries uncover the squares nearby.</li>
+                  </ul>
+                </div>
+              </details>
+              <details data-cat="play">
+                <summary>Why can’t I play Fog on a 4×4 board?</summary>
+                <div class="answer"><p>Fog needs room to hide things, so it’s available on 6×6 and 9×9 boards. Each Fog game uses a single automatic clue setup, and Fog keeps its difficulty records separate from your standard Mastery progress.</p></div>
+              </details>
+              <details data-cat="play">
+                <summary>How does the Daily Challenge work?</summary>
+                <div class="answer">
+                  <p>Every calendar date maps to one board size, one difficulty and one puzzle, so everyone gets the same Daily on the same day. Your results stay on the Daily calendar permanently.</p>
+                  <p>If you lose a Daily, you can retry it. Complete every Daily in a month to collect that month’s trophy in full color. Trophies work offline.</p>
+                </div>
+              </details>
+              <details data-cat="play">
+                <summary>Can I turn off highlights, conflict warnings or sounds?</summary>
+                <div class="answer"><p>Yes. Row, column, region and matching-number highlights are optional, conflict highlighting and mistake limits are configurable, and sound effects, soundscapes and haptics can each be adjusted in Settings.</p></div>
+              </details>
+
+              <details data-cat="progress">
+                <summary>What counts toward “Puzzles Solved”?</summary>
+                <div class="answer">
+                  <p>The Puzzles Solved total combines eligible solo wins across all board sizes and difficulties:</p>
+                  <table class="data-table">
+                    <thead><tr><th>Game</th><th>Counts?</th></tr></thead>
+                    <tbody>
+                      <tr><td>Classic, Timed, Hardcore and Fog</td><td>Yes, on the first credited win for that puzzle.</td></tr>
+                      <tr><td>Daily Challenge</td><td>Yes, on the first credited win. Dailies are also tracked by date.</td></tr>
+                      <tr><td>Shared puzzle from a QR code or link</td><td>Yes, if you win in an eligible mode and that puzzle hasn’t been credited yet.</td></tr>
+                      <tr><td>Zen and Favorite practice replays</td><td>No.</td></tr>
+                      <tr><td>1v1 races and co-op</td><td>No. Each has its own history.</td></tr>
+                    </tbody>
+                  </table>
+                  <p>A puzzle is identified by its board size and starting numbers, so it can only add to your total once, even if you solve it again in another mode. Repeat wins still appear in History. Losses, forfeits and unfinished games add nothing.</p>
+                </div>
+              </details>
+              <details data-cat="progress">
+                <summary>How is my score calculated?</summary>
+                <div class="answer"><p>Your completion score takes into account the difficulty, your time, mistakes, hints and undos, whether it was a Hardcore or Daily game, and the board size. Wins also earn XP toward your level, and coins.</p></div>
+              </details>
+              <details data-cat="progress">
+                <summary>What are coins for? Do they make puzzles easier?</summary>
+                <div class="answer"><p>Coins come from completing puzzles and from one-time achievement rewards. They unlock permanent cosmetics, such as grid themes, app icons and celebrations, and never change how a puzzle plays or scores.</p></div>
+              </details>
+              <details data-cat="progress">
+                <summary>How many achievements are there?</summary>
+                <div class="answer"><p>There are 32 core achievements and 3 separate lifetime prestige milestones, including first-win and ten-win Fog milestones. Each pays out its reward the first time you earn it.</p></div>
+              </details>
+              <details data-cat="progress">
+                <summary>How do I replay a puzzle I liked?</summary>
+                <div class="answer"><p>Mark it as a favorite. From Favorites you can filter, see its replay history and play it again as practice. Practice replays don’t affect your progress.</p></div>
+              </details>
+
+              <details data-cat="data">
+                <summary>How does iCloud sync work?</summary>
+                <div class="answer">
+                  <p>iCloud sync is optional and uses your own private iCloud database. To sync between devices, sign in with the same Apple Account and turn on iCloud sync in the app on each one. Settings shows the sync status and diagnostics.</p>
+                  <p>Turning sync off keeps your local data and stops syncing on that device. It doesn’t delete what’s already in iCloud.</p>
+                </div>
+              </details>
+              <details data-cat="data">
+                <summary>How can I back up my progress or move to a new device?</summary>
+                <div class="answer">
+                  <p>Use iCloud sync, or the backup export and import options in Settings. A <code>.sudokubackup</code> file can include your settings, progress, saved games, favorites, history and custom backgrounds, and importing merges it safely with what’s already there.</p>
+                  <p>Backups contain personal data, so keep them private. If you’re troubleshooting a progress issue, export a backup first.</p>
+                </div>
+              </details>
+              <details data-cat="data">
+                <summary>Does the app have ads or tracking?</summary>
+                <div class="answer"><p>No. There are no ads, no third-party analytics and no tracking. Your data stays on your device and, if you choose, in your private iCloud. See the <a href="privacy.html">Privacy Policy</a> for details.</p></div>
+              </details>
+              <details data-cat="data">
+                <summary>How do I turn reminders on or off?</summary>
+                <div class="answer"><p>The app can remind you about the Daily Challenge and your streak. Turn them on or off in the app’s Settings, or in your device’s Settings under Notifications.</p></div>
+              </details>
+
+              <details data-cat="multi">
+                <summary>What do Race a Friend and co-op need?</summary>
+                <div class="answer"><p>Both use Game Center and an internet connection. Make sure both players are signed in to Game Center and are on the latest version of the app. If something goes wrong, include any error message you see in your report.</p></div>
+              </details>
+              <details data-cat="multi">
+                <summary>How do I invite a friend?</summary>
+                <div class="answer"><p>In Race a Friend, share a private link: you’ll both get the same puzzle on a shared clock. You can also scan a challenge or puzzle QR code from another device with <strong>Scan QR Code</strong> on the main menu.</p></div>
+              </details>
+              <details data-cat="multi">
+                <summary>Where can I see my past races?</summary>
+                <div class="answer"><p>Open <strong>Progress › 1v1</strong> for your match history, with avatar-versus-avatar cards, outcomes, puzzle details and match times. It’s also available from the Race a Friend setup.</p></div>
+              </details>
+              <details data-cat="play">
+                <summary>Can I suggest a feature?</summary>
+                <div class="answer"><p>Please do. <a data-email data-email-keep-label data-email-subject="Feature idea for Not Another Sudoku" href="mailto:notanothersudoku@gmail.com">Email your idea</a> and tell us how it would help you play.</p></div>
+              </details>
+            </div>
+            <p class="faq-empty" data-faq-empty>No questions match that. <a data-email data-email-keep-label data-email-subject="Not Another Sudoku Support" href="mailto:notanothersudoku@gmail.com">Ask us directly</a>.</p>
+          </section>
+
+          <section id="requirements">
+            <h2><span class="n">4</span>Requirements</h2>
+            <div class="req">
+              <div><svg aria-hidden="true"><use href="#i-phone"/></svg><strong>iPhone, iPad &amp; iPhone Duo</strong><span>iOS or iPadOS 18.6 or later</span></div>
+              <div><svg aria-hidden="true"><use href="#i-people"/></svg><strong>Game Center</strong><span>For Race a Friend and co-op</span></div>
+              <div><svg aria-hidden="true"><use href="#i-cloud"/></svg><strong>iCloud (optional)</strong><span>To sync between your devices</span></div>
+            </div>
+          </section>
+
+          <section id="privacy">
+            <h2><span class="n">5</span>Privacy</h2>
+            <p>The <a href="privacy.html">Privacy Policy</a> explains what’s stored on your device and in iCloud, how Game Center is used, and what happens to support emails.</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- The footer lives in assets/js/footer.js. The line below is only shown if JavaScript is off. -->
+  <nas-footer><footer class="site-footer"><div class="container"><p>© 2026 Konstantinos Koronellos · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a></p></div></footer></nas-footer>
 </body>
 </html>
