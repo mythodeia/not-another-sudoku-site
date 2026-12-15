@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://mythodeia.github.io/not-another-sudoku-site/marketing/">Website</a>
+  <a href="https://mythodeia.github.io/not-another-sudoku-site/">Website</a>
   ·
   <a href="https://mythodeia.github.io/not-another-sudoku-site/support.html">Support</a>
   ·
-  <a href="https://mythodeia.github.io/not-another-sudoku-site/">Privacy Policy</a>
+  <a href="https://mythodeia.github.io/not-another-sudoku-site/privacy.html">Privacy Policy</a>
 </p>
 
 ## Find your way to play
