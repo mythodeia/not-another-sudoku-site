@@ -8,5 +8,5 @@ window.NAS_CONFIG = {
 
   // Set to true on launch day. While false, download buttons read
   // "Coming soon to the App Store" and the QR code is captioned the same way.
-  appStoreLive: false,
+  appStoreLive: true,
 };
